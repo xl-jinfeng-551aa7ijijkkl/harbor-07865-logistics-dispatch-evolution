@@ -1,0 +1,6 @@
+{
+  "name": "harbor-07865-environment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline starter service for Harbor #07865 logistics dispatch evolution"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "harbor-07865-logistics-dispatch-evolution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Harbor #07865 B4 cross-module evolution / logistics dispatch (fully original synthetic fixtures)",
+  "scripts": {
+    "test": "node tests/grade.js",
+    "verify:solution": "node -e \"process.env.HARBOR_SOLVER=require('path').resolve('solution/evolve.js');require('./tests/grade.js')\"",
+    "mutate": "node tests/mutate.js",
+    "checkpoint": "node tests/checkpoint.js"
+  }
+}

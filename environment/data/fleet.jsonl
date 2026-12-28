@@ -1,0 +1,8 @@
+{"vehicle_id":"V-3001","depot_id":"D-1001","capacity_kg":1200,"capacity_m3":18,"max_minutes":480,"driver_id":"DR-01","driver_phone":"138-0000-1001"}
+{"vehicle_id":"V-3002","depot_id":"D-1001","capacity_kg":900,"capacity_m3":14,"max_minutes":480,"driver_id":"DR-02","driver_phone":"138-0000-1002"}
+{"vehicle_id":"V-3003","depot_id":"D-1002","capacity_kg":1400,"capacity_m3":20,"max_minutes":480,"driver_id":"DR-03","driver_phone":"138-0000-1003"}
+{"vehicle_id":"V-3004","depot_id":"D-1002","capacity_kg":1000,"capacity_m3":15,"max_minutes":480,"driver_id":"DR-04","driver_phone":"138-0000-1004"}
+{"vehicle_id":"V-3005","depot_id":"D-1003","capacity_kg":1300,"capacity_m3":19,"max_minutes":480,"driver_id":"DR-05","driver_phone":"138-0000-1005"}
+{"vehicle_id":"V-3006","depot_id":"D-1003","capacity_kg":1100,"capacity_m3":16,"max_minutes":480,"driver_id":"DR-06","driver_phone":"138-0000-1006"}
+{"vehicle_id":"V-3007","depot_id":"D-1001","capacity_kg":700,"capacity_m3":10,"max_minutes":480,"driver_id":"DR-07","driver_phone":"138-0000-1007"}
+{"vehicle_id":"V-3008","depot_id":"D-1002","capacity_kg":800,"capacity_m3":11,"max_minutes":480,"driver_id":"DR-08","driver_phone":"138-0000-1008"}

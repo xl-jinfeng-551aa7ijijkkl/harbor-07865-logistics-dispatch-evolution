@@ -1,0 +1,15 @@
+{
+  "task_code": "07865",
+  "scene_tag": "B4/跨模块功能演进/物流调度/#07865",
+  "max_driver_minutes": 480,
+  "batch_id_pattern": "^B-\\d{4}$",
+  "depot_id_pattern": "^D-\\d{4}$",
+  "plan_date_pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+  "allowed_roles": [
+    "dispatcher",
+    "supervisor",
+    "admin"
+  ],
+  "audit_secret": "harbor-07865-synthetic-audit-key-not-a-credential",
+  "phone_mask_keep_last": 4
+}

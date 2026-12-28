@@ -1,0 +1,6 @@
+{"actor_id":"u_disp1","role":"dispatcher","depot_id":"D-1001","display_name":"北环调度员甲"}
+{"actor_id":"u_disp2","role":"dispatcher","depot_id":"D-1002","display_name":"南港调度员乙"}
+{"actor_id":"u_disp3","role":"dispatcher","depot_id":"D-1003","display_name":"东岭调度员丙"}
+{"actor_id":"u_sup1","role":"supervisor","depot_id":"D-1001","display_name":"北环主管"}
+{"actor_id":"u_view1","role":"viewer","depot_id":"D-1001","display_name":"只读观察员"}
+{"actor_id":"u_admin","role":"admin","depot_id":null,"display_name":"全域管理员"}
